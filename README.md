@@ -1,1 +1,2 @@
 # AIRA-Resume-Matcher
+Job seekers frequently need to compare their resumes against a job description to judge whether their skills and experience fit a vacancy. Doing this manually is slow, inconsistent, and easy to get wrong: relevant skills can be overlooked, wording can be unclear, and the resume itself may be poorly structured. This project presents AIRA (AI Resume and Job Description Matcher with Smart Suggestions), a locally runnable web application that reads a resume, compares it with a job description, and generates an improved, professionally formatted resume.
